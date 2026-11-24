@@ -1,12 +1,12 @@
-*.CSV filter=lfs diff=lfs merge=lfs -text
-*.zip filter=lfs diff=lfs merge=lfs -text
-*.csv filter=lfs diff=lfs merge=lfs -text
 *.CSV !text !filter !merge !diff
 *.csv !text !filter !merge !diff
 *.zip !text !filter !merge !diff
 10Ah[[:space:]]na-ion/** filter=lfs diff=lfs merge=lfs -text
 3.2Ah[[:space:]]na-ion/** filter=lfs diff=lfs merge=lfs -text
 5.[[:space:]]Battery[[:space:]]Data[[:space:]]Set/** filter=lfs diff=lfs merge=lfs -text
+*.CSV filter=lfs diff=lfs merge=lfs -text
+*.csv filter=lfs diff=lfs merge=lfs -text
+*.zip filter=lfs diff=lfs merge=lfs -text
 *.xlsx filter=lfs diff=lfs merge=lfs -text
 *.xls filter=lfs diff=lfs merge=lfs -text
 Dataset[[:space:]]1-1.xlsx filter=lfs diff=lfs merge=lfs -text
