@@ -1,0 +1,728 @@
+{
+  "data_mode": "real_dataset",
+  "elapsed_seconds": 744.14,
+  "dataset_inventory": {
+    "li_ion_file_count": 6,
+    "na_ion_3_2ah_file_count": 18,
+    "na_ion_10ah_file_count": 18,
+    "mendeley_xlsx_file_count": 3,
+    "li_ion_pulled": true,
+    "na_ion_pulled": true,
+    "mendeley_pulled": true,
+    "all_real_available": true,
+    "total_files": 45,
+    "pulled_files": 45,
+    "pointer_files": 0,
+    "total_declared_mb": 1357.11
+  },
+  "quality_audit": {
+    "timeseries": {
+      "bronze_rows": 49938,
+      "silver_rows": 49745,
+      "null_voltage_count": 0,
+      "null_temp_count": 0,
+      "null_current_count": 0,
+      "duplicates_removed": 3,
+      "bounds_and_null_removed": 90,
+      "isolation_forest_anomalies_removed": 100,
+      "retention_rate_pct": 99.61
+    },
+    "cycles": {
+      "bronze_rows": 8500,
+      "silver_rows": 8500,
+      "removed": 0
+    }
+  },
+  "duckdb_analytics": {
+    "chemistry_summary": [
+      {
+        "chemistry": "li_ion",
+        "n_records": 28220,
+        "n_cells": 33,
+        "min_voltage_v": 1.858,
+        "mean_voltage_v": 3.669,
+        "max_voltage_v": 4.542,
+        "mean_abs_current_a": 1.566,
+        "min_temp_c": 3.44,
+        "mean_temp_c": 25.23,
+        "max_temp_c": 62.54,
+        "mean_soc": 0.6019
+      },
+      {
+        "chemistry": "na_ion",
+        "n_records": 21525,
+        "n_cells": 6,
+        "min_voltage_v": 1.171,
+        "mean_voltage_v": 3.118,
+        "max_voltage_v": 4.199,
+        "mean_abs_current_a": 1.794,
+        "min_temp_c": 0.26,
+        "mean_temp_c": 22.44,
+        "max_temp_c": 47.74,
+        "mean_soc": 0.5827
+      }
+    ],
+    "aging_summary": [
+      {
+        "chemistry": "li_ion",
+        "data_provenance": "ordered_per_cell",
+        "n_units": 33,
+        "n_records": 2410,
+        "min_soh": 0.4926,
+        "mean_soh": 0.8512,
+        "max_soh": 1.0482,
+        "avg_r_int_ohm": 0.1586,
+        "avg_temp_rise_c": 15.59
+      },
+      {
+        "chemistry": "li_ion",
+        "data_provenance": "pooled_unordered",
+        "n_units": 1,
+        "n_records": 3351,
+        "min_soh": 0.7559,
+        "mean_soh": 0.9184,
+        "max_soh": 1.0,
+        "avg_r_int_ohm": 0.0357,
+        "avg_temp_rise_c": 2.81
+      },
+      {
+        "chemistry": "na_ion",
+        "data_provenance": "pooled_unordered",
+        "n_units": 2,
+        "n_records": 2739,
+        "min_soh": 0.8553,
+        "mean_soh": 0.9472,
+        "max_soh": 1.0,
+        "avg_r_int_ohm": 0.0139,
+        "avg_temp_rise_c": 2.26
+      }
+    ],
+    "protocol_rows": 22
+  },
+  "data_mining": {
+    "kmeans_silhouette": 0.3501,
+    "operating_regimes": [
+      {
+        "operating_regime": 0,
+        "chemistry": "li_ion",
+        "n_samples": 7320,
+        "mean_v_norm": 0.559,
+        "mean_c_rate": -0.777,
+        "mean_temp_rise_c": 5.35,
+        "mean_soc": 0.566
+      },
+      {
+        "operating_regime": 0,
+        "chemistry": "na_ion",
+        "n_samples": 10251,
+        "mean_v_norm": 0.513,
+        "mean_c_rate": -0.177,
+        "mean_temp_rise_c": 2.41,
+        "mean_soc": 0.378
+      },
+      {
+        "operating_regime": 1,
+        "chemistry": "li_ion",
+        "n_samples": 6935,
+        "mean_v_norm": 0.378,
+        "mean_c_rate": -1.519,
+        "mean_temp_rise_c": 12.76,
+        "mean_soc": 0.352
+      },
+      {
+        "operating_regime": 1,
+        "chemistry": "na_ion",
+        "n_samples": 40,
+        "mean_v_norm": 0.459,
+        "mean_c_rate": -2.563,
+        "mean_temp_rise_c": 3.08,
+        "mean_soc": 0.436
+      },
+      {
+        "operating_regime": 2,
+        "chemistry": "li_ion",
+        "n_samples": 3257,
+        "mean_v_norm": 0.662,
+        "mean_c_rate": -0.742,
+        "mean_temp_rise_c": 7.47,
+        "mean_soc": 0.56
+      },
+      {
+        "operating_regime": 2,
+        "chemistry": "na_ion",
+        "n_samples": 1050,
+        "mean_v_norm": 0.541,
+        "mean_c_rate": 0.099,
+        "mean_temp_rise_c": 5.41,
+        "mean_soc": 0.378
+      },
+      {
+        "operating_regime": 3,
+        "chemistry": "li_ion",
+        "n_samples": 10708,
+        "mean_v_norm": 0.984,
+        "mean_c_rate": 0.235,
+        "mean_temp_rise_c": 2.36,
+        "mean_soc": 0.801
+      },
+      {
+        "operating_regime": 3,
+        "chemistry": "na_ion",
+        "n_samples": 10184,
+        "mean_v_norm": 0.851,
+        "mean_c_rate": 0.085,
+        "mean_temp_rise_c": 2.0,
+        "mean_soc": 0.81
+      }
+    ],
+    "domain_shift": [
+      {
+        "task": "SoC",
+        "representation": "1_raw_features",
+        "mmd2": 0.17672,
+        "mean_wasserstein_1": 0.5656,
+        "mean_psi": 2.026
+      },
+      {
+        "task": "SoC",
+        "representation": "2_physics_normalized",
+        "mmd2": 0.11318,
+        "mean_wasserstein_1": 0.4268,
+        "mean_psi": 1.6545
+      },
+      {
+        "task": "SoC",
+        "representation": "3_physics_ocv_coral_aligned",
+        "mmd2": 0.08516,
+        "mean_wasserstein_1": 0.3981,
+        "mean_psi": 1.5183
+      },
+      {
+        "task": "SoH",
+        "representation": "1_raw_features",
+        "mmd2": 0.82533,
+        "mean_wasserstein_1": 1.3414,
+        "mean_psi": 7.5256
+      },
+      {
+        "task": "SoH",
+        "representation": "2_physics_normalized",
+        "mmd2": 0.23192,
+        "mean_wasserstein_1": 0.761,
+        "mean_psi": 4.5789
+      },
+      {
+        "task": "SoH",
+        "representation": "3_physics_ocv_coral_aligned",
+        "mmd2": 0.25404,
+        "mean_wasserstein_1": 0.5797,
+        "mean_psi": 3.3489
+      }
+    ],
+    "top_mi_soc_li": [
+      {
+        "task": "SoC",
+        "chemistry": "li_ion",
+        "feature": "p_norm",
+        "mutual_information": 1.0851
+      },
+      {
+        "task": "SoC",
+        "chemistry": "li_ion",
+        "feature": "v_ir_comp_norm",
+        "mutual_information": 0.9938
+      },
+      {
+        "task": "SoC",
+        "chemistry": "li_ion",
+        "feature": "v_ir_comp_roll_mean",
+        "mutual_information": 0.9846
+      },
+      {
+        "task": "SoC",
+        "chemistry": "li_ion",
+        "feature": "c_rate_roll_mean",
+        "mutual_information": 0.9021
+      },
+      {
+        "task": "SoC",
+        "chemistry": "li_ion",
+        "feature": "v_norm_roll_mean",
+        "mutual_information": 0.7804
+      }
+    ],
+    "top_mi_soc_na": [
+      {
+        "task": "SoC",
+        "chemistry": "na_ion",
+        "feature": "v_ir_comp_norm",
+        "mutual_information": 2.2103
+      },
+      {
+        "task": "SoC",
+        "chemistry": "na_ion",
+        "feature": "v_norm_roll_mean",
+        "mutual_information": 2.186
+      },
+      {
+        "task": "SoC",
+        "chemistry": "na_ion",
+        "feature": "v_ir_comp_roll_mean",
+        "mutual_information": 2.0823
+      },
+      {
+        "task": "SoC",
+        "chemistry": "na_ion",
+        "feature": "v_norm_sq",
+        "mutual_information": 1.9893
+      },
+      {
+        "task": "SoC",
+        "chemistry": "na_ion",
+        "feature": "v_norm",
+        "mutual_information": 1.9885
+      }
+    ],
+    "top_mi_soh_li": [
+      {
+        "task": "SoH",
+        "chemistry": "li_ion",
+        "feature": "v_norm_int_ratio",
+        "mutual_information": 2.3836
+      },
+      {
+        "task": "SoH",
+        "chemistry": "li_ion",
+        "feature": "dis_dur_ratio",
+        "mutual_information": 2.3383
+      },
+      {
+        "task": "SoH",
+        "chemistry": "li_ion",
+        "feature": "r_int_ratio",
+        "mutual_information": 2.2968
+      },
+      {
+        "task": "SoH",
+        "chemistry": "li_ion",
+        "feature": "cv_dur_ratio",
+        "mutual_information": 2.1192
+      },
+      {
+        "task": "SoH",
+        "chemistry": "li_ion",
+        "feature": "cc_dur_ratio",
+        "mutual_information": 2.1149
+      }
+    ],
+    "top_mi_soh_na": [
+      {
+        "task": "SoH",
+        "chemistry": "na_ion",
+        "feature": "dis_dur_ratio",
+        "mutual_information": 1.9556
+      },
+      {
+        "task": "SoH",
+        "chemistry": "na_ion",
+        "feature": "temp_rise_ratio",
+        "mutual_information": 1.7528
+      },
+      {
+        "task": "SoH",
+        "chemistry": "na_ion",
+        "feature": "r_int_ratio",
+        "mutual_information": 1.7528
+      },
+      {
+        "task": "SoH",
+        "chemistry": "na_ion",
+        "feature": "v_norm_int_ratio",
+        "mutual_information": 1.7142
+      },
+      {
+        "task": "SoH",
+        "chemistry": "na_ion",
+        "feature": "ica_peak_ratio",
+        "mutual_information": 1.6786
+      }
+    ]
+  },
+  "unit_counts": {
+    "SoC": {
+      "li_ion": 33,
+      "na_ion": 6
+    },
+    "SoH": {
+      "li_ion": 33,
+      "na_ion": 2
+    }
+  },
+  "evaluation_modes": {
+    "SoC_cross_chemistry": "full",
+    "SoH_cross_chemistry": "exploratory_pooled",
+    "na_soc_within": "leave_one_cell_out_6_folds",
+    "na_soh_within": "exploratory_lowo_temp_confounded"
+  },
+  "external_ncm_soh_test": [
+    {
+      "task": "SoH",
+      "train_source": "nasa_li_ion_33_ordered_cells",
+      "external_test_unit": "li_ncm_25C",
+      "n_rows": 3351,
+      "model": "LinearRegression",
+      "mae": 0.08175,
+      "rmse": 0.09048,
+      "r2": -1.67182
+    },
+    {
+      "task": "SoH",
+      "train_source": "nasa_li_ion_33_ordered_cells",
+      "external_test_unit": "li_ncm_25C",
+      "n_rows": 3351,
+      "model": "RandomForest",
+      "mae": 0.11589,
+      "rmse": 0.13039,
+      "r2": -4.54811
+    },
+    {
+      "task": "SoH",
+      "train_source": "nasa_li_ion_33_ordered_cells",
+      "external_test_unit": "li_ncm_25C",
+      "n_rows": 3351,
+      "model": "XGBoost",
+      "mae": 0.10559,
+      "rmse": 0.12381,
+      "r2": -4.00262
+    }
+  ],
+  "na_soh_lowo_folds": [
+    {
+      "task": "SoH",
+      "chemistry": "na_ion",
+      "train_unit": "na_nfm_m15C",
+      "test_unit": "na_nfm_25C",
+      "model": "LinearRegression",
+      "evaluation_mode": "exploratory_lowo_temp_confounded",
+      "val_rmse": 0.00085,
+      "mae": 0.43344,
+      "rmse": 0.43463,
+      "r2": -182.68219,
+      "train_time_s": 0.0112,
+      "infer_time_ms": 0.209
+    },
+    {
+      "task": "SoH",
+      "chemistry": "na_ion",
+      "train_unit": "na_nfm_m15C",
+      "test_unit": "na_nfm_25C",
+      "model": "RandomForest",
+      "evaluation_mode": "exploratory_lowo_temp_confounded",
+      "val_rmse": 0.02177,
+      "mae": 0.03473,
+      "rmse": 0.04324,
+      "r2": -0.81777,
+      "train_time_s": 0.6923,
+      "infer_time_ms": 43.388
+    },
+    {
+      "task": "SoH",
+      "chemistry": "na_ion",
+      "train_unit": "na_nfm_m15C",
+      "test_unit": "na_nfm_25C",
+      "model": "XGBoost",
+      "evaluation_mode": "exploratory_lowo_temp_confounded",
+      "val_rmse": 0.02062,
+      "mae": 0.04075,
+      "rmse": 0.04912,
+      "r2": -1.3458,
+      "train_time_s": 0.1285,
+      "infer_time_ms": 1.681
+    },
+    {
+      "task": "SoH",
+      "chemistry": "na_ion",
+      "train_unit": "na_nfm_25C",
+      "test_unit": "na_nfm_m15C",
+      "model": "LinearRegression",
+      "evaluation_mode": "exploratory_lowo_temp_confounded",
+      "val_rmse": 0.00064,
+      "mae": 0.08551,
+      "rmse": 0.08962,
+      "r2": -10.16326,
+      "train_time_s": 0.0107,
+      "infer_time_ms": 0.156
+    },
+    {
+      "task": "SoH",
+      "chemistry": "na_ion",
+      "train_unit": "na_nfm_25C",
+      "test_unit": "na_nfm_m15C",
+      "model": "RandomForest",
+      "evaluation_mode": "exploratory_lowo_temp_confounded",
+      "val_rmse": 0.01658,
+      "mae": 0.01326,
+      "rmse": 0.01609,
+      "r2": 0.64015,
+      "train_time_s": 0.7395,
+      "infer_time_ms": 34.118
+    },
+    {
+      "task": "SoH",
+      "chemistry": "na_ion",
+      "train_unit": "na_nfm_25C",
+      "test_unit": "na_nfm_m15C",
+      "model": "XGBoost",
+      "evaluation_mode": "exploratory_lowo_temp_confounded",
+      "val_rmse": 0.01524,
+      "mae": 0.01545,
+      "rmse": 0.01867,
+      "r2": 0.51568,
+      "train_time_s": 0.1595,
+      "infer_time_ms": 1.718
+    }
+  ],
+  "cross_chemistry_per_unit": [
+    {
+      "task": "SoC",
+      "direction": "li_ion_to_na_ion",
+      "target_unit": "na_10.0Ah_bat3",
+      "alignment_scope": "single_unit_transductive_coral",
+      "n_rows": 3585,
+      "raw_rmse": 0.34124,
+      "raw_r2": -0.15578,
+      "phys_rmse": 0.2045,
+      "phys_r2": 0.58492,
+      "aligned_rmse": 0.16335,
+      "aligned_r2": 0.73516
+    },
+    {
+      "task": "SoC",
+      "direction": "li_ion_to_na_ion",
+      "target_unit": "na_10.0Ah_bat4",
+      "alignment_scope": "single_unit_transductive_coral",
+      "n_rows": 3584,
+      "raw_rmse": 0.34335,
+      "raw_r2": -0.16963,
+      "phys_rmse": 0.20489,
+      "phys_r2": 0.58348,
+      "aligned_rmse": 0.16345,
+      "aligned_r2": 0.73493
+    },
+    {
+      "task": "SoC",
+      "direction": "li_ion_to_na_ion",
+      "target_unit": "na_10.0Ah_bat6",
+      "alignment_scope": "single_unit_transductive_coral",
+      "n_rows": 3606,
+      "raw_rmse": 0.34246,
+      "raw_r2": -2.3587,
+      "phys_rmse": 0.17275,
+      "phys_r2": 0.14532,
+      "aligned_rmse": 0.15439,
+      "aligned_r2": 0.31738
+    },
+    {
+      "task": "SoC",
+      "direction": "li_ion_to_na_ion",
+      "target_unit": "na_3.2Ah_bat1",
+      "alignment_scope": "single_unit_transductive_coral",
+      "n_rows": 3573,
+      "raw_rmse": 0.39082,
+      "raw_r2": -0.51271,
+      "phys_rmse": 0.22661,
+      "phys_r2": 0.4914,
+      "aligned_rmse": 0.17333,
+      "aligned_r2": 0.70244
+    },
+    {
+      "task": "SoC",
+      "direction": "li_ion_to_na_ion",
+      "target_unit": "na_3.2Ah_bat2",
+      "alignment_scope": "single_unit_transductive_coral",
+      "n_rows": 3571,
+      "raw_rmse": 0.39169,
+      "raw_r2": -0.52491,
+      "phys_rmse": 0.22449,
+      "phys_r2": 0.49908,
+      "aligned_rmse": 0.17038,
+      "aligned_r2": 0.71147
+    },
+    {
+      "task": "SoC",
+      "direction": "li_ion_to_na_ion",
+      "target_unit": "na_3.2Ah_bat5",
+      "alignment_scope": "single_unit_transductive_coral",
+      "n_rows": 3606,
+      "raw_rmse": 0.43873,
+      "raw_r2": -3.87935,
+      "phys_rmse": 0.2338,
+      "phys_r2": -0.38565,
+      "aligned_rmse": 0.17737,
+      "aligned_r2": 0.20249
+    },
+    {
+      "task": "SoH",
+      "direction": "li_ion_to_na_ion",
+      "target_unit": "na_nfm_25C",
+      "alignment_scope": "single_unit_transductive_coral",
+      "n_rows": 1528,
+      "raw_rmse": 0.21971,
+      "raw_r2": -45.93776,
+      "phys_rmse": 0.03069,
+      "phys_r2": 0.08418,
+      "aligned_rmse": 0.03044,
+      "aligned_r2": 0.09873
+    },
+    {
+      "task": "SoH",
+      "direction": "li_ion_to_na_ion",
+      "target_unit": "na_nfm_m15C",
+      "alignment_scope": "single_unit_transductive_coral",
+      "n_rows": 1211,
+      "raw_rmse": 0.23941,
+      "raw_r2": -78.67343,
+      "phys_rmse": 0.10226,
+      "phys_r2": -13.53475,
+      "aligned_rmse": 0.09805,
+      "aligned_r2": -12.36411
+    }
+  ],
+  "empirical_ocv_audit": {
+    "li_ion": {
+      "estimation_method": "ir_compensated",
+      "n_training_samples_used": 7191,
+      "fitted_on": "training_cells_only",
+      "uses_simulator_formula": false
+    },
+    "na_ion": {
+      "estimation_method": "rest_points",
+      "n_training_samples_used": 4912,
+      "fitted_on": "training_cells_only",
+      "uses_simulator_formula": false
+    }
+  },
+  "compatibility_notes": [
+    "Exploratory SoH cross-chemistry mode: Na-ion SoH comprises 2 pooled Mendeley workbooks (na_nfm_25C at 25 \u00b0C and na_nfm_m15C at -15 \u00b0C) without cell IDs or cycle order. Sequence models (LSTM/GRU) are disabled for pooled SoH; tabular models only."
+  ],
+  "splits": {
+    "SoC": {
+      "li_ion": {
+        "train_cells": [
+          "B0005",
+          "B0018",
+          "B0026",
+          "B0027",
+          "B0028",
+          "B0030",
+          "B0031",
+          "B0038",
+          "B0039",
+          "B0042",
+          "B0043",
+          "B0044",
+          "B0046",
+          "B0047",
+          "B0048",
+          "B0049",
+          "B0051",
+          "B0052",
+          "B0053",
+          "B0056"
+        ],
+        "val_cells": [
+          "B0032",
+          "B0033",
+          "B0041",
+          "B0045",
+          "B0050"
+        ],
+        "test_cells": [
+          "B0006",
+          "B0007",
+          "B0025",
+          "B0029",
+          "B0034",
+          "B0036",
+          "B0054",
+          "B0055"
+        ]
+      },
+      "na_ion": {
+        "train_cells": [
+          "na_10.0Ah_bat4",
+          "na_3.2Ah_bat2",
+          "na_3.2Ah_bat5"
+        ],
+        "val_cells": [
+          "na_10.0Ah_bat6"
+        ],
+        "test_cells": [
+          "na_10.0Ah_bat3",
+          "na_3.2Ah_bat1"
+        ]
+      }
+    },
+    "SoH": {
+      "li_ion": {
+        "train_cells": [
+          "B0005",
+          "B0018",
+          "B0026",
+          "B0027",
+          "B0028",
+          "B0030",
+          "B0031",
+          "B0038",
+          "B0039",
+          "B0042",
+          "B0043",
+          "B0044",
+          "B0046",
+          "B0047",
+          "B0048",
+          "B0049",
+          "B0051",
+          "B0052",
+          "B0053",
+          "B0056"
+        ],
+        "val_cells": [
+          "B0032",
+          "B0033",
+          "B0041",
+          "B0045",
+          "B0050"
+        ],
+        "test_cells": [
+          "B0006",
+          "B0007",
+          "B0025",
+          "B0029",
+          "B0034",
+          "B0036",
+          "B0054",
+          "B0055"
+        ]
+      },
+      "na_ion": {
+        "train_cells": [
+          "na_nfm_25C"
+        ],
+        "val_cells": [],
+        "test_cells": [
+          "na_nfm_m15C"
+        ]
+      }
+    }
+  },
+  "figures": [
+    "outputs/figures/fig1_domain_alignment_pca.png",
+    "outputs/figures/fig2_within_chemistry_benchmarks.png",
+    "outputs/figures/fig3_cross_chemistry_ablation.png",
+    "outputs/figures/fig4_transfer_learning_curves.png",
+    "outputs/figures/fig5_cross_chemistry_parity.png",
+    "outputs/figures/fig6_adaptive_vs_cccv_charging.png",
+    "outputs/figures/fig7_na_soc_loco_per_cell.png"
+  ]
+}
